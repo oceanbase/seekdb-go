@@ -1,0 +1,35 @@
+examples/sql/go.mod
+  s_c860f95e46be98::t_56158863f11f91 8,13-16
+docs/support.md
+  s_c860f95e46be98::t_0b746ccd7943a8 5
+README.md
+  s_c860f95e46be98::t_0b746ccd7943a8 16
+CHANGELOG.md
+  s_c860f95e46be98::t_0b746ccd7943a8 3-9
+go.mod
+  s_c860f95e46be98::t_56158863f11f91 6-9
+examples/sql/go.sum
+  s_c860f95e46be98::t_aa50898daf8f08 7-14
+go.sum
+  s_c860f95e46be98::t_07d3170dfa1dd2 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2f142512b7259d5191511aa9c28c9c2c93d24e27",
+  "prompts": {},
+  "sessions": {
+    "s_c860f95e46be98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24018-af43-7ee0-a98f-05a3feb202f8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wangyunlai <5187215+hnwyllmm@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0b746ccd7943a8": 37,
+    "t_56158863f11f91": 37
+  }
+}
