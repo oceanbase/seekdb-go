@@ -1,0 +1,25 @@
+README.md
+  s_c860f95e46be98::t_f3df81e1b7af36 133-136
+  s_c860f95e46be98::t_b8358547a997ab 118-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4f99d06e7136cbbdf570ab47ecb5e8d93a251762",
+  "prompts": {},
+  "sessions": {
+    "s_c860f95e46be98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24018-af43-7ee0-a98f-05a3feb202f8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wangyunlai <5187215+hnwyllmm@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_91393c4c66c3e9": 34,
+    "t_b8358547a997ab": 37,
+    "t_f3df81e1b7af36": 34
+  }
+}
