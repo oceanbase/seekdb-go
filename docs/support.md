@@ -2,7 +2,7 @@
 
 ## Platforms
 
-The native `v1.4.1` modules embed seekdb 1.4.1.0. Go 1.22+ and cgo are
+The native `v1.4.2` modules embed seekdb 1.4.1.1. Go 1.22+ and cgo are
 required. The runtime defaults to `memory_budget=1G` and `log_disk_size=2G`
 on first initialization; allow additional process memory and disk space.
 

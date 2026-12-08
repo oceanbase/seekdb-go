@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.2
+
+- Embed [SeekDB v1.4.1 HF1](https://github.com/oceanbase/seekdb/releases/tag/v1.4.1%2Bhotfix.1)
+  (engine 1.4.1.1 from `5134733b0fd7`) and libseekdb from `0d1cd473db05`.
+- Pin all four platform modules at `v1.4.2`, using the official C SDK bundles
+  with their runtime resources and license notices.
+
 ## v1.4.1
 
 - Embed SeekDB 1.4.1.0 from `ab58f3d233bc` and libseekdb from `0d1cd473db05`.

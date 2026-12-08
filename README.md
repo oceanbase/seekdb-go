@@ -13,7 +13,7 @@ go get github.com/oceanbase/seekdb-go@latest
 To pin a version of the root module:
 
 ```sh
-go get github.com/oceanbase/seekdb-go@v1.4.1
+go get github.com/oceanbase/seekdb-go@v1.4.2
 ```
 
 The root SDK pins all four native modules, with checksums in `go.sum`. Root SDK
