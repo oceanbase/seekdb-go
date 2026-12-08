@@ -115,8 +115,8 @@ existing `go.mod` and `go.sum` files keep applications on their selected
 version until they upgrade it.
 
 The bundles in this checkout are the four `libseekdb` archives from
-[seekdb-bindings v1.4.1](https://github.com/oceanbase/seekdb-bindings/releases/tag/v1.4.1).
-They contain seekdb 1.4.1.0, its runtime resources and licenses, and the build
+[seekdb-bindings v1.4.1 HF1](https://github.com/oceanbase/seekdb-bindings/releases/tag/v1.4.1%2Bhotfix.1).
+They contain seekdb 1.4.1.1, its runtime resources and licenses, and the build
 provenance in `BUILD-INFO.json`.
 CI runs `Open`, `ConnectionOptions`, `Close`, and reopen tests on all four target
 platforms using checked-out bundles. CI also always tests downloaded native
@@ -130,10 +130,10 @@ the shipped Windows bundle and current integration coverage use TCP.
 
 | Bundle | SHA-256 |
 | --- | --- |
-| macOS arm64 bundle | `c56a78f9b8deb391d9ec6b50033378a671f5cb1f46c6ce14b191859ed0718eda` |
-| Linux amd64 bundle | `55fbd0f5e70f570f29483cadb36306f4462893bf1abc8db2dddb70a163ad3450` |
-| Linux arm64 bundle | `5e564f7103f44e176db8759d3f22a0555c9d31bbc4bb81b891211b555aac79ae` |
-| Windows amd64 bundle | `f135d04bf52f98e06eca07cb469a7fd56fd6c842328756dc8b0cdcb297ab7728` |
+| macOS arm64 bundle | `ced3fb02f5f768409fb5cea23ea9e00e91cb977bd28a0bc36e1a459180e839f6` |
+| Linux amd64 bundle | `1aed048c107382f7ec79b3183492af1c17e707ff34fbcd57eb2191b4dfc34a91` |
+| Linux arm64 bundle | `280198202b83156a0d64074b818c56ef531b5d242c1736d12918c137b57918df` |
+| Windows amd64 bundle | `b35cddc2f0b2c6df7bc765cfa4004cd01aac0f049e7de583b19dd3f6e16ee4a3` |
 
 ## Cache cleanup
 
