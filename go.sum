@@ -1,8 +1,8 @@
-github.com/oceanbase/seekdb-go/native/darwin-arm64 v1.4.1 h1:3Z6B7XuOH9kPSEva3XPx1o85COC3lxf7tKl17h8n5f8=
-github.com/oceanbase/seekdb-go/native/darwin-arm64 v1.4.1/go.mod h1:PpAFEE3avX+g6h6YC93N6bdk/EgDpK3jYIKdR1SE+ng=
-github.com/oceanbase/seekdb-go/native/linux-amd64 v1.4.1 h1:bV4GQ+ImOcrkFYEVHkuCiltNRVNkTr/14/6bfgPMGpU=
-github.com/oceanbase/seekdb-go/native/linux-amd64 v1.4.1/go.mod h1:abpv7arQNzokc1zqUXDAZimVqA17HxsokLCleIw1nOs=
-github.com/oceanbase/seekdb-go/native/linux-arm64 v1.4.1 h1:Kd2+oQdx0rJfSs3s8FKNtiDdA+CksBCMXE/8MkBc8Yo=
-github.com/oceanbase/seekdb-go/native/linux-arm64 v1.4.1/go.mod h1:U6ZcWM2QzkiwE4Qkp+WnhLG+ntDKYtyN+rrfcLjG6ik=
-github.com/oceanbase/seekdb-go/native/windows-amd64 v1.4.1 h1:vCOdXANCfRqghQ2IOp6n7mYW4ziWqFtkaoTknLCl60U=
-github.com/oceanbase/seekdb-go/native/windows-amd64 v1.4.1/go.mod h1:URCEyRIQtMQ+2vs2xs8khzidOZ/sI+Wqu0UGO/ANR+A=
+github.com/oceanbase/seekdb-go/native/darwin-arm64 v1.4.2 h1:gk57lvTkXQKm2l79lwRkd3ed5ZIM/A/T79mjh8ho+w8=
+github.com/oceanbase/seekdb-go/native/darwin-arm64 v1.4.2/go.mod h1:PpAFEE3avX+g6h6YC93N6bdk/EgDpK3jYIKdR1SE+ng=
+github.com/oceanbase/seekdb-go/native/linux-amd64 v1.4.2 h1:f75UWVyYpof8nQB1NnKNpTF7vzwp89bVPTfmn7CoXaU=
+github.com/oceanbase/seekdb-go/native/linux-amd64 v1.4.2/go.mod h1:abpv7arQNzokc1zqUXDAZimVqA17HxsokLCleIw1nOs=
+github.com/oceanbase/seekdb-go/native/linux-arm64 v1.4.2 h1:f/wn/5zdPk8Ils16Xcon5nDT5aslgkfaiDGFKbxfme8=
+github.com/oceanbase/seekdb-go/native/linux-arm64 v1.4.2/go.mod h1:U6ZcWM2QzkiwE4Qkp+WnhLG+ntDKYtyN+rrfcLjG6ik=
+github.com/oceanbase/seekdb-go/native/windows-amd64 v1.4.2 h1:OGHTVFegQMOmp4IczVgJlifNKdag372d3H5Ke2bgCmg=
+github.com/oceanbase/seekdb-go/native/windows-amd64 v1.4.2/go.mod h1:URCEyRIQtMQ+2vs2xs8khzidOZ/sI+Wqu0UGO/ANR+A=
